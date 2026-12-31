@@ -76,9 +76,9 @@ body.lan3-done .post-card .gv-answer{display:block}
 <body>
 <header>
   <h1>Bài 6 — Kiểm nghiệm dung dịch Povidon iod</h1>
-  <p>Dung dịch dùng ngoài chứa iod · Bài 7 trong giáo trình thực tập · Clip không có tiếng, hãy đọc phụ đề · Số liệu trong clip là ví dụ minh họa</p>
+  <p>Dung dịch dùng ngoài chứa iod · Bài 7 trong giáo trình thực tập · Chỉ tiêu 1–4: clip có tiếng và phụ đề, chọn bước có lỗi sai · Chỉ tiêu 5: clip không có tiếng, đọc phụ đề, chọn khung hình · Số liệu trong clip là ví dụ minh họa</p>
   <p style="font-weight:700;margin-top:8px">Hoàn thành hoạt động này trước buổi thực nghiệm trên lớp. Bạn phải trả lời đầy đủ câu hỏi của cả 5 chỉ tiêu, câu tổng hợp và hoạt động Post-test.</p>
-  <p>Hãy xem clip, chọn các khung hình có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng khung đã chọn. Đáp án sẽ được thảo luận trên lớp.</p>
+  <p>Hãy xem clip, chọn các khung hình hoặc bước có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng lựa chọn. Đáp án sẽ được thảo luận trên lớp.</p>
   <span class="badge">Chế độ giáo viên — đáp án mẫu đang hiện</span>
 </header>
 <nav id="nav"></nav>
@@ -86,46 +86,42 @@ body.lan3-done .post-card .gv-answer{display:block}
 <footer>Cả 5 chỉ tiêu, câu tổng hợp và Post-test đều mở ngay từ đầu; hãy dùng mục lục để chuyển tới từng phần và trả lời đầy đủ. Mỗi chỉ tiêu làm tối đa 2 lần; Post-test làm 2 lần luyện tập và lần thứ ba tính điểm do giảng viên mở bằng link riêng sau buổi thực hành, có giới hạn thời gian; trang cho biết bạn làm đúng hay chưa đúng, đã đúng bao nhiêu hoạt động và tỉ lệ phần trăm đúng, kèm gợi ý ôn tập chung, nhưng không hiện đáp án cụ thể. Đáp án chi tiết sẽ được thảo luận trên lớp.</footer>
 <script>
 const DATA=[
-{id:1,title:"Chỉ tiêu 1 — Tính chất",video:"clip-chi-tieu-1.mp4",
+{id:1,title:"Chỉ tiêu 1 — Tính chất",video:"clip-chi-tieu-1.mp4",stepMode:true,
  req:"Yêu cầu: chất lỏng màu nâu thẫm, quan sát bằng cảm quan. Mẫu minh họa ghi nhãn 90 ml.",
- frames:[["1.1"],["1.2"],["1.3"],["1.4"],["1.5"],["1.6"]],
- wrong:["1.4","1.5"],
+ frames:[["1", "Chuẩn bị chai mẫu và dụng cụ quan sát"], ["2", "Cầm chai mẫu quan sát màu chế phẩm"], ["3", "Xem màu trong cốc mẫu"], ["4", "Nhận xét chất lỏng màu nâu thẫm"], ["5", "Đối chiếu yêu cầu tính chất"], ["6", "Kết luận và ghi sổ tay"]],
+ correct:"4",wrong:["2", "3"],
  missingOpts:["Chưa ghi thông tin mẫu trên nhãn vào sổ","Không thiếu bước nào","Chưa đối chiếu nhận xét với yêu cầu chất lượng"],missingOk:1,
- hint:"Chú ý chế phẩm được quan sát qua vật chứa nào, dưới nguồn sáng nào, và màu của dung dịch trong cốc so với chế phẩm nguyên trạng.",
- errKeys:[[["chai ho phach","dong kin","den vang","anh sang vang"],["rot ra coc","coc thuy tinh","anh sang ban ngay","mo chai"]],
-          [["pha loang","them nuoc","nuoc vao coc","mau nhat"],["nguyen trang","khong pha loang","coc thuy tinh","anh sang ban ngay"]]],
+ hint:"Chú ý chế phẩm được quan sát qua vật chứa nào và màu trong cốc so với chế phẩm nguyên trạng.",
+ errKeys:[[["chai nau", "chai ho phach", "dong kin", "qua chai"], ["rot ra coc", "coc thuy tinh", "mo chai", "anh sang ban ngay"]], [["pha loang", "them nuoc", "mau nhat"], ["nguyen trang", "khong pha loang", "coc thuy tinh"]]],
  verdictKeys:[["dat"],["nau tham"]],
- model:"<ul><li><b>Thao tác đúng — khung 1.3:</b> rót chế phẩm ra cốc thủy tinh, quan sát màu dưới ánh sáng ban ngày.</li><li><b>Thao tác sai 1 — khung 1.4:</b> quan sát màu qua chai hổ phách còn đóng kín dưới đèn bàn ánh sáng vàng làm sai lệch nhận xét màu; sửa lại là rót chế phẩm ra cốc thủy tinh trong và quan sát dưới ánh sáng ban ngày.</li><li><b>Thao tác sai 2 — khung 1.5:</b> thêm nước pha loãng chế phẩm trong cốc rồi mới quan sát màu, màu dung dịch nhạt hơn màu chế phẩm; sửa lại là quan sát chế phẩm nguyên trạng, không pha loãng, trong cốc thủy tinh dưới ánh sáng ban ngày.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> đạt, vì chất lỏng màu nâu thẫm đúng yêu cầu.</li></ul>"},
-{id:2,title:"Chỉ tiêu 2 — Giới hạn thể tích",video:"clip-chi-tieu-2.mp4",
+ model:"<ul><li><b>Thao tác đúng — Bước 4:</b> nhận xét chế phẩm là chất lỏng màu nâu thẫm.</li><li><b>Thao tác sai 1 — Bước 2:</b> quan sát qua chai nâu còn đóng kín làm sai lệch màu; sửa lại là rót chế phẩm ra cốc thủy tinh trong, quan sát dưới ánh sáng ban ngày.</li><li><b>Thao tác sai 2 — Bước 3:</b> pha loãng chế phẩm rồi mới nhận xét màu; sửa lại là quan sát chế phẩm nguyên trạng, không pha loãng.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> đạt, vì chất lỏng màu nâu thẫm đúng yêu cầu.</li></ul>"},
+{id:2,title:"Chỉ tiêu 2 — Giới hạn thể tích",video:"clip-chi-tieu-2.mp4",stepMode:true,
  req:"Yêu cầu: thể tích mỗi đơn vị không dưới 90% thể tích ghi trên nhãn; thể tích trung bình không dưới thể tích ghi trên nhãn. Lấy ngẫu nhiên 10 đơn vị, xác định thể tích từng đơn vị bằng bơm tiêm chuẩn hoặc ống đong chuẩn sạch, khô, độ chính xác phù hợp. Nếu 1 đơn vị không đạt, kiểm tra lại lần hai với 20 đơn vị khác. Nhãn minh họa 90 ml nên 90% nhãn là 81 ml.",
- frames:[["2.1"],["2.2"],["2.3"],["2.4"],["2.5"],["2.6"],["2.7"],["2.8"]],
- wrong:["2.2","2.5"],
+ frames:[["1", "Chuẩn bị các chai mẫu và ống đong"], ["2", "Rót chai đầu tiên vào ống đong, đọc thể tích"], ["3", "Đo tiếp các chai còn lại, ghi từng thể tích"], ["4", "Ghi các thể tích 91, 89, 92, 90 và 93 ml"], ["5", "Tính thể tích trung bình 91,0 ml"], ["6", "Đối chiếu yêu cầu thể tích"], ["7", "Kết luận và ghi sổ tay"]],
+ correct:"5",wrong:["1", "2"],
  missingOpts:["Chưa lấy ngẫu nhiên đủ số đơn vị cho lần thử đầu","Chưa tính thể tích trung bình","Không thiếu bước nào"],missingOk:2,
- hint:"Đếm số đơn vị được xếp lên bàn ở khung đầu của phần thử, và chú ý tình trạng thành ống đong trước khi rót chế phẩm vào đo.",
- errKeys:[[["5 don vi","nam don vi","chi lay 5","thieu don vi","khong du 10"],["10 don vi","du 10","muoi don vi"]],
-          [["ong dong uot","con uot","nuoc dong","giot nuoc","thanh ong uot"],["sach kho","sach, kho","ong dong kho","lau kho","lam kho"]]],
+ hint:"Đếm số chai được chuẩn bị cho lần thử đầu và chú ý tình trạng ống đong trước khi rót chế phẩm.",
+ errKeys:[[["5 chai", "nam chai", "chi lay 5", "thieu don vi", "khong du 10"], ["10 chai", "du 10", "muoi chai", "10 don vi"]], [["ong dong uot", "con uot", "giot nuoc", "thanh ong uot"], ["sach kho", "sach, kho", "ong dong kho", "lam kho"]]],
  verdictKeys:[["dat"],["89"],["81"],["91"]],
- model:"<ul><li><b>Thao tác đúng — khung 2.4:</b> lấy ngẫu nhiên đủ 10 đơn vị chế phẩm cho lần thử đầu.</li><li><b>Thao tác sai 1 — khung 2.2:</b> chỉ xếp 5 đơn vị chế phẩm lên bàn để thử; sửa lại là lấy ngẫu nhiên đủ 10 đơn vị cho lần thử đầu.</li><li><b>Thao tác sai 2 — khung 2.5:</b> rót chế phẩm vào ống đong chuẩn còn ướt, giọt nước đọng trên thành ống làm sai số đo; sửa lại là dùng ống đong chuẩn sạch, khô, độ chính xác phù hợp.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> đạt, vì đơn vị nhỏ nhất 89 ml không dưới 81 ml (90% nhãn) và thể tích trung bình 91,0 ml không dưới 90 ml ghi nhãn, không phải thử lại.</li></ul>"},
-{id:3,title:"Chỉ tiêu 3 — pH",video:"clip-chi-tieu-3.mp4",
+ model:"<ul><li><b>Thao tác đúng — Bước 5:</b> tính thể tích trung bình 91,0 ml từ các số đo đã ghi.</li><li><b>Thao tác sai 1 — Bước 1:</b> chỉ chuẩn bị 5 chai; sửa lại là lấy ngẫu nhiên đủ 10 đơn vị cho lần thử đầu.</li><li><b>Thao tác sai 2 — Bước 2:</b> rót chế phẩm vào ống đong còn ướt; sửa lại là dùng ống đong chuẩn sạch, khô, độ chính xác phù hợp.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> các số đo minh họa có đơn vị nhỏ nhất 89 ml, không dưới 81 ml, và trung bình 91,0 ml không dưới 90 ml ghi nhãn.</li></ul>"},
+{id:3,title:"Chỉ tiêu 3 — pH",video:"clip-chi-tieu-3.mp4",stepMode:true,
  req:"Yêu cầu: pH 1,5–6,5. Đo trên pH kế với cặp điện cực calomel – thủy tinh; chuẩn hóa máy bằng đệm chuẩn pH 4 và pH 7 theo SOP của bộ môn; đầu điện cực ngập trong dung dịch thử, đợi tín hiệu ổn định, ghi nhận pH, lặp lại hai lần và lấy giá trị trung bình.",
- frames:[["3.1"],["3.2"],["3.3"],["3.4"],["3.5"],["3.6"],["3.7"],["3.8"]],
- wrong:["3.3","3.5"],
+ frames:[["1", "Chuẩn bị máy đo pH, điện cực và cốc mẫu"], ["2", "Chuẩn hóa máy đo pH"], ["3", "Nhúng điện cực vào mẫu, ghi pH 4,84"], ["4", "Đối chiếu yêu cầu pH 1,5–6,5"], ["5", "Kết luận và ghi sổ tay"]],
+ correct:"4",wrong:["2", "3"],
  missingOpts:["Không thiếu bước nào","Chưa chuẩn hóa máy bằng đệm chuẩn","Chưa đợi tín hiệu pH ổn định"],missingOk:0,
- hint:"Chú ý máy được chuẩn hóa bằng những dung dịch đệm nào, và số lần đo mẫu trước khi đối chiếu kết luận với giới hạn.",
- errKeys:[[["mot dem","chi dem ph 7","thieu dem ph 4","bo dem ph 4","chi ph 7"],["ph 4 va ph 7","ca hai dem","du hai dem","hai dem","dem ph 4"]],
-          [["mot lan","chi do mot","chua do lap","ket luan ngay","chua tinh trung binh"],["hai lan","trung binh","do lap","lap lai"]]],
+ hint:"Chú ý máy được chuẩn hóa bằng những dung dịch đệm nào và số lần đo mẫu trước khi kết luận.",
+ errKeys:[[["mot dem", "chi mot dem", "thieu dem", "chi dem ph 7", "chi dem ph 4"], ["ph 4 va ph 7", "ca hai dem", "hai dem", "du hai dem"]], [["mot lan", "chi do mot", "chua do lap", "chua tinh trung binh"], ["hai lan", "do lap", "lap lai", "trung binh"]]],
  verdictKeys:[["dat"],["4,84","4.84"],["1,5","6,5","1.5","6.5"]],
- model:"<ul><li><b>Thao tác đúng — khung 3.4:</b> đầu điện cực ngập trong dung dịch thử, đợi tín hiệu ổn định rồi ghi số đo 4,82.</li><li><b>Thao tác sai 1 — khung 3.3:</b> chỉ chuẩn hóa máy bằng đệm chuẩn pH 7, bỏ đệm pH 4; sửa lại là chuẩn hóa bằng cả đệm chuẩn pH 4 và pH 7 theo SOP của bộ môn.</li><li><b>Thao tác sai 2 — khung 3.5:</b> mới đo một lần đã ghi kết quả và đối chiếu kết luận ngay, chưa đo lặp và chưa tính trung bình; sửa lại là đo lặp lại hai lần và lấy giá trị pH trung bình rồi mới kết luận.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> pH trung bình 4,84 nằm trong giới hạn 1,5–6,5 nên đạt.</li></ul>"},
-{id:4,title:"Chỉ tiêu 4 — Định tính",video:"clip-chi-tieu-4.mp4",
+ model:"<ul><li><b>Thao tác đúng — Bước 4:</b> đối chiếu kết quả với yêu cầu pH 1,5–6,5.</li><li><b>Thao tác sai 1 — Bước 2:</b> chỉ chuẩn hóa máy bằng một dung dịch đệm; sửa lại là chuẩn hóa bằng đệm chuẩn pH 4 và pH 7 theo SOP của bộ môn.</li><li><b>Thao tác sai 2 — Bước 3:</b> chỉ đo một lần rồi ghi kết quả; sửa lại là đo lặp lại hai lần và lấy giá trị pH trung bình.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> pH minh họa 4,84 nằm trong giới hạn 1,5–6,5 nên đạt.</li></ul>"},
+{id:4,title:"Chỉ tiêu 4 — Định tính",video:"clip-chi-tieu-4.mp4",stepMode:true,
  req:"Yêu cầu: chế phẩm thể hiện phép thử định tính của povidon iod, gồm bốn thử nghiệm: hồ tinh bột cho màu xanh thẫm; giấy lọc tẩm hồ tinh bột trên miệng bình không chuyển xanh trong 60 giây; sau khi mất màu bằng natri thiosulfat 0,1 M, thêm acid hydrocloric 1 M và kali dicromat 7,0% xuất hiện tủa đỏ; amoni cobalthiocyanat vừa acid hóa cho tủa xanh lam.",
- frames:[["4.1"],["4.2"],["4.3"],["4.4"],["4.5"],["4.6"],["4.7"],["4.8"],["4.9"],["4.10"],["4.11"],["4.12"]],
- wrong:["4.4","4.7"],
+ frames:[["1", "Chuẩn bị ống nghiệm, bình nón, giấy lọc và thuốc thử"], ["2", "Thêm hồ tinh bột, dung dịch chuyển xanh thẫm"], ["3", "Phủ giấy lọc tẩm hồ tinh bột lên miệng bình, xem giấy"], ["4", "Giấy lọc không chuyển qua màu xanh"], ["5", "Thêm acid hydrocloric và kali dicromat"], ["6", "Xuất hiện tủa màu đỏ"], ["7", "Thêm amoni cobalthiocyanat đã acid hóa, tủa xanh lam"], ["8", "Đối chiếu bốn thử nghiệm với yêu cầu"], ["9", "Kết luận và ghi sổ tay"]],
+ correct:"2",wrong:["3", "5"],
  missingOpts:["Chưa pha loãng chế phẩm cho thử nghiệm hồ tinh bột","Chưa để riêng phần dung dịch cho thử nghiệm cuối","Không thiếu bước nào"],missingOk:2,
- hint:"Chú ý đồng hồ bấm giờ ở khung ghi kết quả giấy lọc, và màu của dung dịch trong ống nghiệm lúc thêm acid hydrocloric, kali dicromat so với bước làm mất màu iod.",
- errKeys:[[["10 giay","muoi giay","chua du 60","doc som","ghi som"],["60 giay","du 60","sau muoi giay"]],
-          [["con mau","chua mat mau","mau nau","truoc khi mat mau"],["mat mau","thiosulfat","tung giot","den mat mau"]]],
+ hint:"Chú ý thời gian quan sát giấy lọc và màu dung dịch khi thêm acid hydrocloric, kali dicromat.",
+ errKeys:[[["10 giay", "muoi giay", "chua du 60", "doc som", "ghi som"], ["60 giay", "du 60", "sau muoi giay"]], [["con mau", "chua mat mau", "mau nau", "truoc khi mat mau"], ["mat mau", "thiosulfat", "tung giot", "den mat mau"]]],
  verdictKeys:[["dat"],["xanh tham"],["khong chuyen xanh"],["tua do"],["tua xanh lam"]],
- model:"<ul><li><b>Thao tác đúng — khung 4.2:</b> pha loãng 1 ml chế phẩm thành 20 ml, lấy 1 ml thêm 1 ml hỗn hợp hồ tinh bột, dung dịch có màu xanh thẫm.</li><li><b>Thao tác sai 1 — khung 4.4:</b> mới quan sát giấy lọc 10 giây đã ghi kết quả; sửa lại là quan sát đủ 60 giây, giấy lọc không chuyển qua màu xanh.</li><li><b>Thao tác sai 2 — khung 4.7:</b> thêm acid hydrocloric và kali dicromat khi dung dịch còn màu nâu của iod, chưa làm mất màu; sửa lại là thêm từng giọt natri thiosulfat 0,1 M đến khi mất màu iod, rồi mới lấy 5 ml thêm acid và dicromat.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> đạt, vì đủ bốn hiện tượng: màu xanh thẫm, giấy lọc không chuyển xanh trong 60 giây, tủa đỏ và tủa xanh lam.</li></ul>"},
+ model:"<ul><li><b>Thao tác đúng — Bước 2:</b> thêm hồ tinh bột, dung dịch chuyển màu xanh thẫm.</li><li><b>Thao tác sai 1 — Bước 3:</b> đọc giấy lọc tẩm hồ tinh bột sau 10 giây; sửa lại là quan sát đủ 60 giây, giấy lọc không chuyển qua màu xanh.</li><li><b>Thao tác sai 2 — Bước 5:</b> thêm acid hydrocloric và kali dicromat khi dung dịch còn màu nâu của iod; sửa lại là thêm từng giọt natri thiosulfat 0,1 M đến khi mất màu rồi mới thêm acid và dicromat.</li><li><b>Bước còn thiếu:</b> không thiếu bước nào.</li><li><b>Đánh giá:</b> đạt, vì đủ bốn hiện tượng quy định của iod và povidon.</li></ul>"},
 {id:5,title:"Chỉ tiêu 5 — Định lượng",video:"clip-chi-tieu-5.mp4",
  req:"Yêu cầu: hàm lượng iod (I) 0,85–1,20% (kl/tt). Lấy chính xác 10 ml chế phẩm vào bình nón, thêm 10 ml acid hydrocloric 0,1 M và nước vừa đủ 150 ml, chuẩn độ bằng natri thiosulfat 0,02 N, điểm kết thúc bằng chuẩn độ đo điện thế hoặc chỉ thị hồ tinh bột. 1 ml natri thiosulfat 0,02 N tương đương 2,538 mg iod.",
  frames:[["5.1"],["5.2"],["5.3"],["5.4"],["5.5"],["5.6"],["5.7"],["5.8"],["5.9"],["5.10"]],
@@ -152,16 +148,16 @@ DATA.forEach(d=>{
    <h2>${d.title}</h2><div class="req">${d.req}</div>
    <video controls preload="metadata" playsinline src="${d.video}"></video>
    <div class="quiz">
-    <p class="debai">Hãy xem clip ${d.title.toLowerCase()}, chọn các khung hình có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng khung đã chọn:</p>
-    <button class="reveal-frames" type="button" aria-expanded="false">Hãy chọn khung hình có lỗi sai</button>
+    <p class="debai">Hãy xem clip ${d.title.toLowerCase()}, chọn các khung hình hoặc bước có lỗi sai trong thao tác, kỹ thuật hoặc quá trình đánh giá, rồi điền lỗi sai phát hiện và cách chỉnh sửa cho từng lựa chọn:</p>
+    <button class="reveal-frames" type="button" aria-expanded="false">${d.stepMode?"Hãy chọn bước có lỗi sai":"Hãy chọn khung hình có lỗi sai"}</button>
     <div class="frame-picker" hidden>
-      <p><b>1) Tích chọn nút của khung hình có lỗi sai.</b> Số khung tương ứng nhãn nhỏ trong clip.</p>
-      <div class="frame-buttons">${d.frames.map(f=>`<button class="frame-choice" type="button" data-code="${f[0]}" aria-pressed="false">Khung ${f[0]}</button>`).join("")}</div>
+      <p><b>1) Tích chọn nút của ${d.stepMode?"bước":"khung hình"} có lỗi sai.</b> ${d.stepMode?"Số bước tương ứng nhãn “Bước …” trong clip; bước chuẩn bị đã là Bước 1.":"Số khung tương ứng nhãn nhỏ trong clip."}</p>
+      <div class="frame-buttons">${d.frames.map(f=>`<button class="frame-choice" type="button" data-code="${f[0]}" aria-pressed="false">${d.stepMode?"Bước":"Khung"} ${f[0]}</button>`).join("")}</div>
       <div class="error-details">${d.frames.map(f=>`
         <div class="error-detail" data-code="${f[0]}" hidden>
-          <h3>Khung ${f[0]}</h3>
+          <h3>${d.stepMode?"Bước":"Khung"} ${f[0]}${d.stepMode&&f[1]?" — "+f[1]:""}</h3>
           <label for="err${d.id}-${f[0]}">Lỗi sai phát hiện là gì:</label>
-          <textarea class="error-text" id="err${d.id}-${f[0]}" data-code="${f[0]}" placeholder="Lỗi sai trong khung này là …"></textarea>
+          <textarea class="error-text" id="err${d.id}-${f[0]}" data-code="${f[0]}" placeholder="Lỗi sai trong ${d.stepMode?"bước":"khung"} này là …"></textarea>
           <label for="fix${d.id}-${f[0]}">Cách chỉnh sửa:</label>
           <textarea class="fix-text" id="fix${d.id}-${f[0]}" data-code="${f[0]}" placeholder="Cách thực hiện đúng là …"></textarea>
         </div>`).join("")}
@@ -185,7 +181,7 @@ DATA.forEach(d=>{
   reveal.onclick=()=>{
     picker.hidden=!picker.hidden;
     reveal.setAttribute("aria-expanded",String(!picker.hidden));
-    reveal.textContent=picker.hidden?"Hãy chọn khung hình có lỗi sai":"Ẩn các nút khung hình";
+    reveal.textContent=picker.hidden?(d.stepMode?"Hãy chọn bước có lỗi sai":"Hãy chọn khung hình có lỗi sai"):(d.stepMode?"Ẩn các nút bước":"Ẩn các nút khung hình");
   };
   sec.querySelectorAll(".frame-choice").forEach(btn=>{
     btn.onclick=()=>{
@@ -467,7 +463,7 @@ function checkCompletion(){
   if(allCriteria&&finDone&&allPost){
     const done=document.getElementById("completion");done.hidden=false;
     const ps=postScore(),cs=criteriaScore();
-    document.getElementById("completionScore").innerHTML=`<b>Tổng kết:</b> bạn đã đúng ${ps.c}/5 hoạt động Post-test (${ps.p}%) và đúng ${cs.c}/5 chỉ tiêu trong phần chọn khung hình (${cs.p}%).`;
+    document.getElementById("completionScore").innerHTML=`<b>Tổng kết:</b> bạn đã đúng ${ps.c}/5 hoạt động Post-test (${ps.p}%) và đúng ${cs.c}/5 chỉ tiêu trong phần chọn bước/khung hình (${cs.p}%).`;
     done.scrollIntoView({behavior:"smooth",block:"nearest"});
   }
 }
@@ -479,13 +475,13 @@ function grade(d,sec){
   const verTxt=document.getElementById("verTxt"+d.id).value.trim();
   const box=sec.querySelector(".feedback");
   const missing=[];
-  if(st.selected.size===0)missing.push("chọn ít nhất một khung hình có lỗi sai");
+  if(st.selected.size===0)missing.push(d.stepMode?"chọn ít nhất một bước có lỗi sai":"chọn ít nhất một khung hình có lỗi sai");
   const errTxt={},fixTxt={};
   sec.querySelectorAll(".error-text").forEach(t=>{errTxt[t.dataset.code]=t.value.trim();});
   sec.querySelectorAll(".fix-text").forEach(t=>{fixTxt[t.dataset.code]=t.value.trim();});
   st.selected.forEach(code=>{
-    if((errTxt[code]||"").length<8)missing.push("điền lỗi sai phát hiện ở Khung "+code);
-    if((fixTxt[code]||"").length<8)missing.push("điền cách chỉnh sửa ở Khung "+code);
+    if((errTxt[code]||"").length<8)missing.push("điền lỗi sai phát hiện ở "+(d.stepMode?"Bước ":"Khung ")+code);
+    if((fixTxt[code]||"").length<8)missing.push("điền cách chỉnh sửa ở "+(d.stepMode?"Bước ":"Khung ")+code);
   });
   if(miss===undefined)missing.push("chọn bước còn thiếu");
   if(!ver)missing.push("chọn đánh giá đạt/không đạt/thử lại");
@@ -499,9 +495,9 @@ function grade(d,sec){
   st.attempts++;
   const selected=[...st.selected].sort();
   const parts={
-    "chọn đúng các khung hình có lỗi sai":selected.length===d.wrong.length&&d.wrong.every(w=>st.selected.has(w)),
-    "lỗi sai phát hiện ở từng khung đã chọn":d.wrong.every((w,i)=>st.selected.has(w)&&hit(errTxt[w]||"",[d.errKeys[i][0]])),
-    "cách chỉnh sửa ở từng khung đã chọn":d.wrong.every((w,i)=>st.selected.has(w)&&hit(fixTxt[w]||"",[d.errKeys[i][1]])),
+    [d.stepMode?"chọn đúng các bước có lỗi sai":"chọn đúng các khung hình có lỗi sai"]:selected.length===d.wrong.length&&d.wrong.every(w=>st.selected.has(w)),
+    [d.stepMode?"lỗi sai phát hiện ở từng bước đã chọn":"lỗi sai phát hiện ở từng khung đã chọn"]:d.wrong.every((w,i)=>st.selected.has(w)&&hit(errTxt[w]||"",[d.errKeys[i][0]])),
+    [d.stepMode?"cách chỉnh sửa ở từng bước đã chọn":"cách chỉnh sửa ở từng khung đã chọn"]:d.wrong.every((w,i)=>st.selected.has(w)&&hit(fixTxt[w]||"",[d.errKeys[i][1]])),
     "nhận xét bước còn thiếu":Number(miss)===d.missingOk,
     "đánh giá đạt/không đạt kèm căn cứ":ver==="dat"&&hit(verTxt,d.verdictKeys)};
   const allOk=Object.values(parts).every(Boolean);
